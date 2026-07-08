@@ -1,0 +1,68 @@
+Analyzing janmitra...                                           
+
+   info - Don't invoke 'print' in production code. Try using a logging framework - lib\src\data\datasources\dataset_local_datasource.dart:198:7 - avoid_print
+   info - Don't invoke 'print' in production code. Try using a logging framework - lib\src\data\datasources\dataset_local_datasource.dart:207:7 - avoid_print
+   info - Don't invoke 'print' in production code. Try using a logging framework - lib\src\data\datasources\dataset_local_datasource.dart:216:7 - avoid_print
+   info - Don't invoke 'print' in production code. Try using a logging framework - lib\src\data\datasources\dataset_local_datasource.dart:225:7 - avoid_print
+   info - Don't invoke 'print' in production code. Try using a logging framework - lib\src\data\datasources\dataset_local_datasource.dart:234:7 - avoid_print
+   info - Don't invoke 'print' in production code. Try using a logging framework - lib\src\data\datasources\gemini_remote_datasource.dart:17:7 - avoid_print
+   info - Type could be non-nullable. Try changing the type to be non-nullable - lib\src\data\datasources\remote\cloud_functions_datasource.dart:28:35 - unnecessary_nullable_for_final_variable_declarations
+warning - The value of the field '_duplicateDetectionRepository' isn't used. Try removing the field, or using it - lib\src\data\repositories\citizen\ai_processing_repository_impl.dart:24:38 - unused_field
+warning - Unused import: 'package:cloud_firestore/cloud_firestore.dart'. Try removing the import directive - lib\src\data\repositories\mp\mp_dashboard_repository_impl.dart:1:8 - unused_import
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\domain\usecases\ai_analysis_usecases.dart:1:8 - always_use_package_imports
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\domain\usecases\ai_analysis_usecases.dart:2:8 - always_use_package_imports
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\domain\usecases\ai_analysis_usecases.dart:3:8 - always_use_package_imports
+warning - Unused import: 'dart:typed_data'. Try removing the import directive - lib\src\domain\usecases\report_generation_usecase.dart:1:8 - unused_import
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\domain\usecases\report_generation_usecase.dart:5:8 - always_use_package_imports
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\domain\usecases\report_generation_usecase.dart:35:69 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\domain\usecases\report_generation_usecase.dart:38:47 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\domain\usecases\report_generation_usecase.dart:43:44 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\domain\usecases\report_generation_usecase.dart:48:54 - prefer_const_constructors
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead. Try replacing the use of the deprecated member with the replacement - lib\src\domain\usecases\report_generation_usecase.dart:49:11 - deprecated_member_use
+   info - The addition of multiple elements could be inlined. Try using the spread operator ('...') to inline the addition - lib\src\domain\usecases\report_generation_usecase.dart:53:16 - prefer_spread_collections
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\domain\usecases\report_generation_usecase.dart:56:48 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\presentation\providers\app_providers.dart:68:16 - prefer_const_constructors
+  error - Undefined class 'StateRef'. Try changing the name to the name of an existing class, or creating a class with the name 'StateRef' - lib\src\presentation\providers\citizen\ai_processing_provider.dart:7:32 - undefined_class
+  error - Undefined class 'StreamRef'. Try changing the name to the name of an existing class, or creating a class with the name 'StreamRef' - lib\src\presentation\providers\citizen\citizen_providers.dart:114:4 - undefined_class
+  error - Undefined class 'StateNotifierRef'. Try changing the name to the name of an existing class, or creating a class with the name 'StateNotifierRef' - lib\src\presentation\providers\citizen\voice_recording_provider.dart:100:4 - undefined_class
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\presentation\providers\dataset_providers.dart:2:8 - always_use_package_imports
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\presentation\providers\dataset_providers.dart:3:8 - always_use_package_imports
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\presentation\providers\dataset_providers.dart:4:8 - always_use_package_imports
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\presentation\providers\dataset_providers.dart:5:8 - always_use_package_imports
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\presentation\providers\dataset_providers.dart:6:8 - always_use_package_imports
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\presentation\providers\dataset_providers.dart:7:8 - always_use_package_imports
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\presentation\providers\dataset_providers.dart:8:8 - always_use_package_imports
+warning - The left operand can't be null, so the right operand is never executed. Try removing the operator and the right operand - lib\src\presentation\providers\dataset_providers.dart:62:57 - dead_null_aware_expression
+warning - The left operand can't be null, so the right operand is never executed. Try removing the operator and the right operand - lib\src\presentation\providers\dataset_providers.dart:63:55 - dead_null_aware_expression
+  error - Undefined class 'StateRef'. Try changing the name to the name of an existing class, or creating a class with the name 'StateRef' - lib\src\presentation\providers\locale_provider.dart:5:28 - undefined_class
+  error - Undefined class 'FutureRef'. Try changing the name to the name of an existing class, or creating a class with the name 'FutureRef' - lib\src\presentation\providers\mp\mp_providers.dart:55:4 - undefined_class
+  error - Undefined class 'FutureRef'. Try changing the name to the name of an existing class, or creating a class with the name 'FutureRef' - lib\src\presentation\providers\mp\mp_providers.dart:64:4 - undefined_class
+  error - Undefined class 'StateRef'. Try changing the name to the name of an existing class, or creating a class with the name 'StateRef' - lib\src\presentation\providers\theme_provider.dart:5:31 - undefined_class
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre. Try replacing the use of the deprecated member with the replacement - lib\src\presentation\screens\common\language_selection_screen.dart:30:15 - deprecated_member_use
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\presentation\screens\common\settings_screen.dart:3:8 - always_use_package_imports
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\presentation\screens\common\settings_screen.dart:4:8 - always_use_package_imports
+   info - Use 'package:' imports for files in the 'lib' directory. Try converting the URI to a 'package:' URI - lib\src\presentation\screens\common\settings_screen.dart:5:8 - always_use_package_imports
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre. Try replacing the use of the deprecated member with the replacement - lib\src\presentation\screens\common\settings_screen.dart:27:13 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\src\presentation\screens\mp\mp_complaint_details_screen.dart:69:39 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\src\presentation\screens\mp\views\mp_home_view.dart:150:38 - use_build_context_synchronously
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\presentation\screens\mp\views\mp_home_view.dart:201:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\presentation\screens\mp\views\mp_map_view.dart:55:14 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\presentation\screens\mp\views\mp_map_view.dart:56:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\presentation\screens\mp\views\mp_map_view.dart:57:18 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\presentation\screens\mp\views\mp_map_view.dart:59:20 - prefer_const_constructors
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\src\presentation\screens\mp\views\mp_map_view.dart:87:29 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\src\presentation\screens\mp\views\mp_map_view.dart:88:34 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\src\presentation\screens\mp\views\mp_map_view.dart:89:34 - curly_braces_in_flow_control_structures
+   info - Use 'const' for final variables initialized to a constant value. Try replacing 'final' with 'const' - lib\src\presentation\theme\app_theme.dart:13:5 - prefer_const_declarations
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes. Try adding 'const' before the literal - lib\src\presentation\theme\app_theme.dart:59:19 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\src\presentation\theme\app_theme.dart:60:9 - prefer_const_constructors
+warning - Unused import: 'package:janmitra_ai/src/domain/entities/citizen/complaint_status.dart'. Try removing the import directive - lib\src\presentation\widgets\citizen\recent_activity_tile.dart:4:8 - unused_import
+
+flutter : 57 issues found. (ran in 7.1s)
+At line:1 char:60
++ ... \janmitra'; flutter analyze > 'C:\Users\jahna\Downloads\janmitra\jans ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (57 issues found. (ran in 7.1s):St 
+   ring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
